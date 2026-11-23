@@ -6,6 +6,7 @@ Security researcher and systems engineer in Gothenburg. I audit smart contracts 
 
 Fixed-fee Solidity and Rust audits. Proof of concept for every High and Critical, a coverage statement naming what was read, and a fix review after you patch.
 
+- Web3 protocols: https://dodusecurity.xyz
 - Services and fees: https://dodu.se/services
 - What the report looks like: https://dodu.se/audit-report-template
 - Capability statement: https://dodu.se/downloads/dodu-security-capability-statement.pdf
